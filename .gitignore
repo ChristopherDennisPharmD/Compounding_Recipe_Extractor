@@ -1,0 +1,35 @@
+```gitignore
+# Local-only data (never commit real compounding data)
+.local/
+
+# Generated outputs
+outputs/
+*.docx
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+venv/
+.env/
+*.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Pyproject/Setuptools build artifacts
+build/
+dist/
+*.egg-info/
